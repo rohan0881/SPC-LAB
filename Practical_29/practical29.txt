@@ -1,0 +1,24 @@
+Practical 29
+
+Aim: To store the information of five employees using an array of structures and an array inside the structure.
+
+Description: Each employee has id, name and an array of salaries. An array of 5 such employees is made and the data is entered and displayed using loops.
+
+Output:
+Enter id and name of employee 1: 101 Rahul
+Enter salary of 3 months: 50000 50000 52000
+Enter id and name of employee 2: 102 Pooja
+Enter salary of 3 months: 54000 54000 54000
+Enter id and name of employee 3: 103 Karan
+Enter salary of 3 months: 45000 46000 47000
+Enter id and name of employee 4: 104 Sneha
+Enter salary of 3 months: 60000 60000 62000
+Enter id and name of employee 5: 105 Vikas
+Enter salary of 3 months: 40000 41000 42000
+
+ID	Name	Total Salary
+101	Rahul	152000
+102	Pooja	162000
+103	Karan	138000
+104	Sneha	182000
+105	Vikas	123000

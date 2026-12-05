@@ -1,0 +1,14 @@
+Practical 8
+
+Aim: To find the maximum of three numbers using the ternary operator and to do type casting.
+
+Description: The ternary operator (?:) works like a short if-else. For type casting, tried int to float and char to int to see how the value changes.
+
+Output:
+Enter three numbers: 12 45 30
+Maximum = 45
+
+7 / 2 = 3
+(float)7 / 2 = 3.50
+char A as int = 65
+int 66 as char = B

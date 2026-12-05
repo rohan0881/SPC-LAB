@@ -1,0 +1,8 @@
+Practical 1
+
+Aim: To install a C compiler and IDE and run the first Hello World program.
+
+Description: I installed GCC and Code::Blocks, then wrote a basic program using stdio.h and printf. A C program goes through preprocessing, compiling, linking and then runs.
+
+Output:
+Hello, World!

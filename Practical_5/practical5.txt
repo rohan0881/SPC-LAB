@@ -1,0 +1,12 @@
+Practical 5
+
+Aim: To declare variables of different types (int, float, char) and constants and print them.
+
+Description: Declared variables with different data types and a constant using const. Also tried valid and invalid variable names and local and global variables to understand scope.
+
+Output:
+int a = 10
+float b = 3.14
+char c = A
+const MAX = 100
+g inside main = 20

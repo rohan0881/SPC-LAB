@@ -1,0 +1,9 @@
+Practical 11
+
+Aim: To print the sum of first n natural numbers using a while loop.
+
+Description: A counter starts from 1 and keeps adding to sum till it reaches n. Answer can be checked with n(n+1)/2.
+
+Output:
+Enter n: 10
+Sum of first 10 natural numbers = 55

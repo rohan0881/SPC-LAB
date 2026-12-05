@@ -1,0 +1,17 @@
+Practical 4
+
+Aim: To take name, age and marks of three subjects from the user and print them in a proper format.
+
+Description: Used scanf() to take input and printf() with format specifiers (%s, %d, %f) to print. Also found total and percentage of the marks.
+
+Output:
+Enter name: Amit
+Enter age: 19
+Enter marks of 3 subjects: 78 85 90
+
+----- Student Details -----
+Name       : Amit
+Age        : 19
+Marks      : 78, 85, 90
+Total      : 253.00
+Percentage : 84.33%

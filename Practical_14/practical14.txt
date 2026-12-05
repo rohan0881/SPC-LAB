@@ -1,0 +1,9 @@
+Practical 14
+
+Aim: To generate the Fibonacci series.
+
+Description: Each term is the sum of the previous two terms, starting from 0 and 1. Used a loop and a third variable to get the next term.
+
+Output:
+How many terms? 10
+Fibonacci series: 0 1 1 2 3 5 8 13 21 34 

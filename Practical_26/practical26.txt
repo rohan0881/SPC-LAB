@@ -1,0 +1,16 @@
+Practical 26
+
+Aim: To make a structure for student details and store many students using an array of structures.
+
+Description: A structure holds name, roll number and marks. An array of this structure stores all students and they are printed using a loop.
+
+Output:
+How many students? 3
+Enter roll no, name and marks of student 1: 1 Amit 85
+Enter roll no, name and marks of student 2: 2 Neha 92
+Enter roll no, name and marks of student 3: 3 Rohit 74
+
+Roll	Name	Marks
+1	Amit	85.0
+2	Neha	92.0
+3	Rohit	74.0

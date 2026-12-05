@@ -1,0 +1,8 @@
+Practical 2
+
+Aim: To write a simple C program that prints "Hello, C!" and uses comments.
+
+Description: This shows the basic syntax of C and the main() function. Comments (// and /* */) are ignored by the compiler so they do not change the output.
+
+Output:
+Hello, C!

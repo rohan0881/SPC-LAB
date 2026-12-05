@@ -1,0 +1,14 @@
+Practical 20
+
+Aim: To write user defined functions for factorial, prime check and swapping two numbers.
+
+Description: Made three functions and called them from main(). Swapping is done using pointers so the values change in main() also.
+
+Output:
+Enter a number for factorial: 5
+Factorial of 5 = 120
+Enter a number to check prime: 17
+17 is prime
+Enter two numbers to swap: 3 8
+Before swap: a = 3, b = 8
+After swap: a = 8, b = 3

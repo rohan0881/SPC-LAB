@@ -1,0 +1,10 @@
+Practical 27
+
+Aim: To add two distances in feet and inches using structures.
+
+Description: Feet and inches are added separately. If inches become 12 or more, 12 is subtracted and 1 is added to feet.
+
+Output:
+Enter first distance (feet inch): 5 9
+Enter second distance (feet inch): 3 7
+Sum of distances = 9 feet 4 inch

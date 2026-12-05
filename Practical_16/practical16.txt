@@ -1,0 +1,22 @@
+Practical 16
+
+Aim: To print the given star patterns using nested loops.
+
+Description: Outer loop is for rows and inner loop prints the stars. For the second pattern, spaces are printed first and then the stars.
+
+Output:
+Pattern (a)
+* 
+* * 
+* * * 
+* * * * 
+* * * * * 
+* * * * * * 
+
+Pattern (b)
+          * 
+        * * 
+      * * * 
+    * * * * 
+  * * * * * 
+* * * * * * 

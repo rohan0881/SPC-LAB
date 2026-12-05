@@ -1,0 +1,66 @@
+Practical 30
+
+Aim: To write a menu driven program using string functions like strlen, strcat, strcpy, strcmp and strrev.
+
+Description: A menu is shown inside a do-while loop and switch calls the function chosen. strrev is not available in GCC so it has to be written manually.
+
+Output:
+
+1. Length
+2. Concatenate
+3. Copy
+4. Compare
+5. Reverse
+6. Exit
+Enter your choice: 1
+Enter a string: Programming
+Length = 11
+
+1. Length
+2. Concatenate
+3. Copy
+4. Compare
+5. Reverse
+6. Exit
+Enter your choice: 2
+Enter two strings: Hello World
+Concatenated string = HelloWorld
+
+1. Length
+2. Concatenate
+3. Copy
+4. Compare
+5. Reverse
+6. Exit
+Enter your choice: 3
+Enter a string: Copy
+Copied string = Copy
+
+1. Length
+2. Concatenate
+3. Copy
+4. Compare
+5. Reverse
+6. Exit
+Enter your choice: 4
+Enter two strings: abc abc
+Strings are equal
+
+1. Length
+2. Concatenate
+3. Copy
+4. Compare
+5. Reverse
+6. Exit
+Enter your choice: 5
+Enter a string: Hello
+Reversed string = olleH
+
+1. Length
+2. Concatenate
+3. Copy
+4. Compare
+5. Reverse
+6. Exit
+Enter your choice: 6
+Exit

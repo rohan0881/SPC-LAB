@@ -1,0 +1,22 @@
+Practical 6
+
+Aim: To show different data types and modifiers, print their sizes using sizeof() and do some arithmetic.
+
+Description: Printed the size of char, int, float, double and the modified types like long and unsigned. The sizes depend on the system. Then did +, -, *, / and % on two numbers.
+
+Output:
+Size of char = 1
+Size of int = 4
+Size of float = 4
+Size of double = 8
+Size of short = 2
+Size of long = 8
+Size of long long = 8
+Size of unsigned int = 4
+
+Enter two numbers: 10 3
+10 + 3 = 13
+10 - 3 = 7
+10 * 3 = 30
+10 / 3 = 3
+10 % 3 = 1

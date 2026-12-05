@@ -1,0 +1,10 @@
+Practical 3
+
+Aim: To write a program using macros and preprocessor directives like #define and #include.
+
+Description: #define is used to make constants (like PI) and small macros. The preprocessor replaces them before compiling. Commented lines are skipped and do not run.
+
+Output:
+Radius = 5
+Area of circle = 78.50
+Square of 6 = 36

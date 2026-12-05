@@ -1,0 +1,18 @@
+Practical 22
+
+Aim: To store marks in an array and find total, average, highest and lowest, and to add two matrices using a 2D array.
+
+Description: Marks are stored in a 1D array and checked in a loop. For matrix addition, two 2D arrays are added element by element.
+
+Output:
+Enter marks of 5 students: 56 78 90 45 67
+Total = 336
+Average = 67.20
+Highest = 90
+Lowest = 45
+
+Enter first 2x2 matrix: 1 2 3 4
+Enter second 2x2 matrix: 5 6 7 8
+Sum of matrices:
+6 8 
+10 12 

@@ -1,0 +1,15 @@
+Practical 15
+
+Aim: To check vowel or consonant and positive, negative or zero using switch case.
+
+Description: For vowel check, cases a, e, i, o, u are grouped together and everything else is a consonant. For the number, its sign is used in the switch.
+
+Program (i) Vowel or consonant
+Output:
+Enter an alphabet: E
+E is a vowel
+
+Program (ii) Positive, negative or zero
+Output:
+Enter a number: -7
+Negative

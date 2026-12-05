@@ -1,0 +1,16 @@
+Practical 25
+
+Aim: To find the transpose of a matrix using arrays.
+
+Description: In transpose, rows become columns, so the element at [i][j] goes to [j][i].
+
+Output:
+Enter rows and columns: 2 3
+Enter the matrix: 1 2 3 4 5 6
+Original matrix:
+1 2 3 
+4 5 6 
+Transpose:
+1 4 
+2 5 
+3 6 

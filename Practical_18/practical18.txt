@@ -1,0 +1,14 @@
+Practical 18
+
+Aim: To print first 10 Fibonacci numbers, sum of even numbers till N and to use break, continue and goto.
+
+Description: Sum of even numbers is found by checking i % 2 == 0. continue skips an iteration, break comes out of the loop and goto jumps to a label.
+
+Output:
+First 10 Fibonacci numbers: 0 1 1 2 3 5 8 13 21 34 
+Enter N: 10
+Sum of even numbers till 10 = 30
+Skip 5 and stop at 8: 1 2 3 4 6 7 
+goto example: 1
+goto example: 2
+goto example: 3

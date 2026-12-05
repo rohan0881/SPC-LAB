@@ -1,0 +1,14 @@
+Practical 9
+
+Aim: To write a program to evaluate V = u + at, S = ut + 1/2at^2, T = 2*a + sqrt(b) + 9c and H = sqrt(b^2 + p^2).
+
+Description: Used math.h for sqrt(). Took the values from the user and printed the answer of each equation. While compiling, -lm may be needed on Linux.
+
+Output:
+Enter u, a and t: 10 2 5
+V = 20.00
+S = 75.00
+Enter a, b and c: 2 16 3
+T = 35.00
+Enter b and p: 3 4
+H = 5.00

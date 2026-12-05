@@ -1,0 +1,10 @@
+Practical 13
+
+Aim: To count the digits of a number and print its reverse.
+
+Description: Last digit is taken using % 10, added to the reverse (rev = rev * 10 + digit) and the number is divided by 10. Count increases each time.
+
+Output:
+Enter a number: 12345
+Number of digits = 5
+Reverse = 54321

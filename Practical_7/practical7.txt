@@ -1,0 +1,37 @@
+Practical 7
+
+Aim: To implement arithmetic, relational, logical, assignment, increment/decrement and bitwise operators.
+
+Description: Took two numbers and applied all types of operators on them. Also checked the difference between a++ and ++a and the bitwise operators &, |, ^, << and >>.
+
+Output:
+Enter a and b: 12 5
+
+Arithmetic
+a + b = 17
+a - b = 7
+a * b = 60
+
+Relational
+a > b = 1
+a == b = 0
+a != b = 1
+
+Logical
+a && b = 1
+a || b = 1
+!a = 0
+
+Assignment
+x += b gives 17
+
+Increment / Decrement
+a++ = 12
+++a = 14
+
+Bitwise
+a & b = 4
+a | b = 13
+a ^ b = 9
+a << 1 = 24
+a >> 1 = 6

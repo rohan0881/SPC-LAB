@@ -1,0 +1,9 @@
+Practical 12
+
+Aim: To check whether a number is an Armstrong number or not using a for loop.
+
+Description: A number is Armstrong if the sum of cubes of its digits is equal to the number (for 3 digit numbers). Digits are taken out using % 10 and / 10.
+
+Output:
+Enter a number: 153
+153 is an Armstrong number

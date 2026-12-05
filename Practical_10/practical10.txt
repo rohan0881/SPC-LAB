@@ -1,0 +1,10 @@
+Practical 10
+
+Aim: To calculate grade from marks using if-else ladder and show remarks using switch case.
+
+Description: Marks are checked in ranges (90+, 80+, 70+ etc.) to get the grade. Then switch case is used on the grade to print the remark.
+
+Output:
+Enter marks: 85
+Grade = B
+Remark: Very Good

@@ -1,0 +1,10 @@
+Practical 23
+
+Aim: To find the duplicate elements in an array.
+
+Description: Each element is compared with the elements after it using two loops. If it matches, it is printed as a duplicate.
+
+Output:
+Enter size of array: 7
+Enter elements: 4 2 7 2 9 4 4
+Duplicate elements: 4 2 

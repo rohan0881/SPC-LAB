@@ -1,0 +1,11 @@
+Practical 21
+
+Aim: To use auto, static, register and extern variables and see the difference.
+
+Description: auto variables are created every time a function is called, static keeps its value between calls, register is stored in the CPU register and extern is used for a global variable.
+
+Output:
+Call 1: auto = 1, static = 1
+Call 2: auto = 1, static = 2
+Call 3: auto = 1, static = 3
+extern variable g = 100

@@ -1,0 +1,9 @@
+Practical 19
+
+Aim: To display prime numbers between two numbers using a function.
+
+Description: A function checks if a number is prime (only divisible by 1 and itself). main() takes the range and calls it for every number in between.
+
+Output:
+Enter lower and upper limit: 10 30
+Prime numbers between 10 and 30: 11 13 17 19 23 29 
